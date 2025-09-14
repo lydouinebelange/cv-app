@@ -1,0 +1,173 @@
+{
+  "personal_information": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "title": "Software Engineer",
+    "profile_summary": "Passionate software engineer with 5+ years of experience in building scalable web applications and mobile solutions.",
+    "contact": {
+      "email": "john.doe@example.com",
+      "phone": "+1 234 567 890",
+      "address": "123 Main Street, City, Country",
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": "https://johndoe.dev",
+      "website": "https://personal-website.com"
+    },
+    "date_of_birth": "1990-05-12",
+    "nationality": "American",
+    "marital_status": "Single",
+    "photo_url": "https://example.com/profile.jpg"
+  },
+
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "University of Example",
+      "location": "New York, USA",
+      "start_date": "2010-09-01",
+      "end_date": "2014-06-30",
+      "gpa": "3.8/4.0",
+      "honors": "Magna Cum Laude",
+      "courses": ["Algorithms", "Databases", "Artificial Intelligence"]
+    },
+    {
+      "degree": "Master of Science in Software Engineering",
+      "institution": "Tech University",
+      "location": "San Francisco, USA",
+      "start_date": "2015-09-01",
+      "end_date": "2017-06-30",
+      "thesis": "Machine Learning for Predictive Analytics"
+    }
+  ],
+
+  "work_experience": [
+    {
+      "position": "Full Stack Developer",
+      "company": "TechCorp",
+      "location": "San Francisco, USA",
+      "start_date": "2017-07-01",
+      "end_date": "2020-08-30",
+      "responsibilities": [
+        "Developed REST APIs in Node.js and Laravel",
+        "Designed UI components with React and TailwindCSS",
+        "Improved system performance by 30% through code optimization"
+      ],
+      "achievements": [
+        "Promoted to Team Lead after 1 year",
+        "Implemented CI/CD pipeline reducing deployment time by 50%"
+      ],
+      "technologies": ["React", "Node.js", "Laravel", "Docker", "MySQL"]
+    },
+    {
+      "position": "Senior Software Engineer",
+      "company": "InnoSoft",
+      "location": "Remote",
+      "start_date": "2020-09-01",
+      "end_date": "Present",
+      "responsibilities": [
+        "Architecting scalable microservices",
+        "Mentoring junior developers",
+        "Leading agile sprints"
+      ]
+    }
+  ],
+
+  "skills": {
+    "technical": [
+      { "name": "JavaScript", "level": "Expert" },
+      { "name": "Python", "level": "Intermediate" },
+      { "name": "Kotlin", "level": "Intermediate" },
+      { "name": "SQL/NoSQL Databases", "level": "Advanced" },
+      { "name": "Docker & Kubernetes", "level": "Intermediate" }
+    ],
+    "soft": [
+      "Problem-solving",
+      "Teamwork",
+      "Leadership",
+      "Communication",
+      "Adaptability"
+    ]
+  },
+
+  "languages": [
+    { "language": "English", "proficiency": "Native" },
+    { "language": "French", "proficiency": "Intermediate" },
+    { "language": "Spanish", "proficiency": "Basic" }
+  ],
+
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date_obtained": "2021-03-10",
+      "expiry_date": "2024-03-10",
+      "certificate_url": "https://aws.amazon.com/cert"
+    },
+    {
+      "name": "Google Professional Cloud Architect",
+      "issuer": "Google",
+      "date_obtained": "2022-05-15"
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Medik’App",
+      "description": "Mobile app for managing medical appointments and health records.",
+      "technologies": ["Kotlin", "Room", "MVVM"],
+      "url": "https://github.com/johndoe/medikapp"
+    },
+    {
+      "title": "Online CV Generator",
+      "description": "Web platform to generate AI-assisted resumes.",
+      "technologies": ["React", "Laravel", "TailwindCSS"],
+      "url": "https://cvgen.io"
+    }
+  ],
+
+  "publications": [
+    {
+      "title": "AI in Healthcare",
+      "journal": "Journal of AI Research",
+      "date": "2021-08-12",
+      "url": "https://researchgate.net/publication/ai-healthcare"
+    }
+  ],
+
+  "awards": [
+    {
+      "title": "Employee of the Year",
+      "issuer": "TechCorp",
+      "year": "2019"
+    }
+  ],
+
+  "volunteer_experience": [
+    {
+      "role": "Coding Mentor",
+      "organization": "Girls Who Code",
+      "location": "Remote",
+      "start_date": "2019-01-01",
+      "end_date": "Present",
+      "description": "Mentored young women in programming and career development."
+    }
+  ],
+
+  "interests": [
+    "Reading tech blogs",
+    "Anime & Manga",
+    "Open-source contributions",
+    "Gaming",
+    "Politics"
+  ],
+
+  "references": [
+    {
+      "name": "Jane Smith",
+      "position": "CTO",
+      "company": "TechCorp",
+      "email": "jane.smith@techcorp.com",
+      "phone": "+1 987 654 321"
+    }
+  ]
+}
